@@ -1,36 +1,47 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Lokprakash Babu | Portfolio
 
-## Getting Started
+A minimalistic portfolio built with Next.js and TypeScript.
 
-First, run the development server:
+## 🚀 Features
+
+- **Performance First**: Built with Next.js 16.
+- **Modern UI**: Clean, typography-focused design using [Fraunces](https://fonts.google.com/specimen/Fraunces) and [Inter](https://fonts.google.com/specimen/Inter).
+- **Responsive**: Fully optimized for mobile, tablet, and desktop experiences.
+
+## 🛠 Tech Stack
+
+- **Framework**: [Next.js](https://nextjs.org/)
+- **Language**: [TypeScript](https://www.typescriptlang.org/)
+- **Styling**: [Tailwind CSS v4](https://tailwindcss.com/)
+- **Deployment**: [Vercel](https://vercel.com/)
+
+## ⚙️ Getting Started
+
+First, install the dependencies:
+
+```bash
+npm install
+```
+
+Then, run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## ✍️ Customizing Content
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+All personal data, projects, and experiences are managed in `app/portfolio-data.ts`. Simply modify the `profile`, `experience`, `projects`, and `writing` constants to update the portfolio.
 
-## Learn More
+## 🌐 Links
 
-To learn more about Next.js, take a look at the following resources:
+- **LinkedIn**: [lokprakashbabu](https://www.linkedin.com/in/lokprakashbabu/)
+- **GitHub**: [Lokprakash-babu](https://github.com/Lokprakash-babu)
+- **Twitter/X**: [@Lokprakash13](https://x.com/Lokprakash13)
+- **Blog**: [Hashnode](https://rookiecoderlok.hashnode.dev/)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Built with ❤️ by [Lokprakash Babu](https://github.com/Lokprakash-babu)
