@@ -8,6 +8,7 @@ import {
   writing,
   writingProfiles,
 } from "./portfolio-data";
+import RoleTimeline from "./sections/RoleTimeline";
 
 export default function Home() {
   return (
@@ -26,7 +27,7 @@ export default function Home() {
       </header>
 
       <main className="content">
-        <section id="home" className="section intro">
+        <section id="home" className="section intro simple-hero">
           <p className="label">Portfolio</p>
           <h1>{profile.headline}</h1>
           <p className="lead">
@@ -62,36 +63,7 @@ export default function Home() {
             <p className="label">Professional Experience</p>
             <h2>Roles that shaped how I build</h2>
           </div>
-          <div className="relative space-y-6 pl-7 before:absolute before:bottom-4 before:left-2 before:top-4 before:w-px before:bg-zinc-300">
-            {experience.map((item, index) => (
-              <article
-                className="relative rounded-2xl border border-zinc-300/80 bg-white/90 p-6 shadow-[0_8px_24px_rgba(15,23,42,0.05)] transition hover:-translate-y-0.5 hover:border-zinc-400 hover:shadow-[0_14px_30px_rgba(15,23,42,0.08)]"
-                key={`${item.company}-${item.role}`}
-              >
-                <span className="absolute -left-11 top-6 grid h-6 w-6 place-items-center rounded-full border border-zinc-300 bg-[#f7f6f2] text-[10px] font-semibold tracking-[0.12em] text-zinc-600">
-                  {String(index + 1).padStart(2, "0")}
-                </span>
-                <div className="flex flex-wrap items-center justify-between gap-3">
-                  <h3 className="text-[1.28rem] leading-tight">{item.role}</h3>
-                  <span className="rounded-full border border-zinc-300 bg-zinc-50 px-2.5 py-1 text-xs font-medium text-zinc-600">
-                    {item.period}
-                  </span>
-                </div>
-                <p className="mt-1 text-[0.93rem] text-zinc-500">{item.company}</p>
-                <p className="mt-3 text-[1rem] leading-7 text-zinc-700">{item.impact}</p>
-                <div className="mt-4 flex flex-wrap gap-2">
-                  {item.highlights.map((highlight) => (
-                    <span
-                      key={highlight}
-                      className="rounded-full border border-zinc-300 bg-white px-3 py-1 text-[0.74rem] text-zinc-600"
-                    >
-                      {highlight}
-                    </span>
-                  ))}
-                </div>
-              </article>
-            ))}
-          </div>
+          <RoleTimeline items={experience} />
         </section>
 
         <section id="work" className="section">
