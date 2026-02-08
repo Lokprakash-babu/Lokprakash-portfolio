@@ -31,10 +31,6 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-## ✍️ Customizing Content
-
-All personal data, projects, and experiences are managed in `app/portfolio-data.ts`. Simply modify the `profile`, `experience`, `projects`, and `writing` constants to update the portfolio.
-
 ## 🌐 Links
 
 - **LinkedIn**: [lokprakashbabu](https://www.linkedin.com/in/lokprakashbabu/)

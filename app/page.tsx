@@ -54,7 +54,7 @@ export default function Home() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              Blog
+              Blogs
             </a>
           </div>
           <ul className="numbers">
