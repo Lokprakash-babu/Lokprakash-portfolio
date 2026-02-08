@@ -34,14 +34,11 @@ export const profile = {
   headline: "I design and build thoughtful software experiences.",
   bio: "I care about clean execution, product clarity, and fast interfaces that feel effortless to use.",
   location: "Bengaluru, India",
-  education: [
-    "BITS Pilani (WILP) - M.Tech in Software Engineering",
-    "Amrita Vishwa Vidyapeetham - B.Tech in Computer Science",
-  ],
+  education: ["BITS Pilani - M.Tech in Software Engineering"],
   links: {
     linkedin: "https://www.linkedin.com/in/lokprakashbabu/",
     github: "https://github.com/Lokprakash-babu",
-    x: "https://twitter.com/Lokprakash_b",
+    x: "https://x.com/Lokprakash13",
     blog: "https://rookiecoderlok.hashnode.dev/",
   },
 };
@@ -62,7 +59,7 @@ export const writingProfiles: WritingProfile[] = [
 ];
 
 export const stats = [
-  { label: "Years Building Products", value: "4+" },
+  { label: "Years Building Products", value: "5+" },
   { label: "Core Focus", value: "Web Products" },
   { label: "Working Style", value: "Calm + Precise" },
 ];
@@ -94,7 +91,7 @@ export const skills = [
 export const experience: ExperienceItem[] = [
   {
     company: "HackerRank",
-    role: "Software Engineer 2",
+    role: "Software Engineer",
     period: "Current",
     impact:
       "Driving product quality and engineering velocity on mission-critical hiring and assessment workflows.",
@@ -106,7 +103,7 @@ export const experience: ExperienceItem[] = [
   },
   {
     company: "Xflow",
-    role: "Software Engineer",
+    role: "Software Engineer & Product Manager",
     period: "Previous",
     impact:
       "Built fintech-focused product experiences for modern international payment operations.",
@@ -134,49 +131,47 @@ export const projects: ProjectItem[] = [
   {
     name: "Parrot",
     summary:
-      "A fullstack short-video platform inspired by YouTube Shorts with Firebase and robust media handling.",
+      "A Slack app that transforms your raw, rushed, or robotic messages into something more human — with improved politeness, clarity, or simplicity.",
     stack: "React, Node.js, Firebase, Cloud Storage",
-    blogUrl: "https://rookiecoderlok.hashnode.dev/building-parrot",
+    blogUrl:
+      "https://dev.to/rookiecoder/meet-parrot-the-slack-app-that-talks-like-you-want-to-3hic",
   },
   {
     name: "RecruitRight",
     summary:
       "Career platform concept focused on smarter discovery, profile quality, and recruiter-candidate fit.",
     stack: "React, Fullstack APIs, Product Analytics",
-    blogUrl: "https://rookiecoderlok.hashnode.dev/",
+    blogUrl:
+      "https://rookiecoderlok.hashnode.dev/revolutionizing-recruitment-an-ai-powered-hackathon-project",
   },
   {
     name: "SkillSnap",
     summary:
       "Developer learning workflow project to capture, structure, and revisit practical engineering knowledge quickly.",
     stack: "TypeScript, Next.js, Structured Content",
-    blogUrl: "https://rookiecoderlok.hashnode.dev/",
+    blogUrl:
+      "https://rookiecoderlok.hashnode.dev/creating-a-simple-project-with-aws-amplify",
   },
   {
     name: "PDF Puppeteer",
     summary:
       "Fast PDF generation toolkit with dynamic templating and production-safe rendering patterns.",
     stack: "Node.js, Puppeteer, Template Engines",
-    blogUrl: "https://rookiecoderlok.hashnode.dev/build-your-own-pdf-generator",
+    blogUrl: "https://rookiecoderlok.hashnode.dev/pdf-with-puppeteer",
   },
 ];
 
 export const writing: WritingItem[] = [
   {
-    title: "Building a Better Speed Typing App with React and Firebase",
-    publication: "Hashnode",
-    link: "https://rookiecoderlok.hashnode.dev/building-a-better-speed-typing-app-with-react-and-firebase",
-  },
-  {
     title:
-      "Building Parrot: A Fullstack YouTube Shorts App With React, Node.js and Firebase",
-    publication: "Hashnode",
-    link: "https://rookiecoderlok.hashnode.dev/building-parrot",
+      "A Slack app that transforms your raw, rushed, or robotic messages into something more human — with improved politeness, clarity, or simplicity.",
+    publication: "Dev Community",
+    link: "https://dev.to/rookiecoder/meet-parrot-the-slack-app-that-talks-like-you-want-to-3hic",
   },
   {
     title: "Build your own PDF generator",
     publication: "Hashnode",
-    link: "https://rookiecoderlok.hashnode.dev/build-your-own-pdf-generator",
+    link: "https://rookiecoderlok.hashnode.dev/pdf-with-puppeteer",
   },
   {
     title: "Read all posts on DEV Community",

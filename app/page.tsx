@@ -35,17 +35,26 @@ export default function Home() {
             products that are practical, reliable, and human.
           </p>
           <div className="links-inline">
-            <a href={profile.links.linkedin} target="_blank" rel="noopener noreferrer">
+            <a
+              href={profile.links.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               LinkedIn
             </a>
-            <a href={profile.links.github} target="_blank" rel="noopener noreferrer">
+            <a
+              href={profile.links.github}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               GitHub
             </a>
-            <a href={profile.links.blog} target="_blank" rel="noopener noreferrer">
+            <a
+              href={profile.links.blog}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               Blog
-            </a>
-            <a href={profile.links.x} target="_blank" rel="noopener noreferrer">
-              X
             </a>
           </div>
           <ul className="numbers">
@@ -87,8 +96,12 @@ export default function Home() {
                       {project.stack}
                     </p>
                   </div>
-                  <h3 className="mt-3 text-[1.4rem] leading-tight">{project.name}</h3>
-                  <p className="mt-3 text-[1rem] leading-7 text-zinc-700">{project.summary}</p>
+                  <h3 className="mt-3 text-[1.4rem] leading-tight">
+                    {project.name}
+                  </h3>
+                  <p className="mt-3 text-[1rem] leading-7 text-zinc-700">
+                    {project.summary}
+                  </p>
                   {(project.repoUrl || project.blogUrl) && (
                     <a
                       href={project.repoUrl ?? project.blogUrl}
@@ -145,7 +158,9 @@ export default function Home() {
                   <p className="text-[0.7rem] uppercase tracking-[0.14em] text-zinc-500">
                     {article.publication}
                   </p>
-                  <h3 className="mt-3 text-[1.2rem] leading-snug">{article.title}</h3>
+                  <h3 className="mt-3 text-[1.2rem] leading-snug">
+                    {article.title}
+                  </h3>
                   <span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-[#1f5d8d]">
                     Read article
                     <span
@@ -202,13 +217,25 @@ export default function Home() {
             direction, I&apos;d love to connect.
           </p>
           <div className="links-inline">
-            <a href={profile.links.linkedin} target="_blank" rel="noopener noreferrer">
+            <a
+              href={profile.links.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               Connect on LinkedIn
             </a>
-            <a href={profile.links.github} target="_blank" rel="noopener noreferrer">
+            <a
+              href={profile.links.github}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               GitHub
             </a>
-            <a href={profile.links.blog} target="_blank" rel="noopener noreferrer">
+            <a
+              href={profile.links.blog}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               Hashnode
             </a>
           </div>

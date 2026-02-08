@@ -12,6 +12,10 @@ export const metadata: Metadata = {
     "Frontend",
     "Portfolio",
   ],
+  icons: {
+    icon: [{ url: "/favicon.svg", type: "image/svg+xml" }],
+    shortcut: [{ url: "/favicon.svg", type: "image/svg+xml" }],
+  },
 };
 
 export default function RootLayout({
